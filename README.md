@@ -20,11 +20,7 @@
 
 ### About
 
-Hi, I'm Alessio, a 16-year-old from Italy.
-
-I really like computer science, and ever since I was little, I've always been curious about computers, how they were built, and how they worked on both the hardware and software sides.
-
-One of the things I like to do most is building PCs—choosing components, checking compatibility, and handling the assembly myself.
+I'm Alessio, 16, from Italy. I build PCs and I'm interested in how computers work — hardware and software.
 
 ---
 
