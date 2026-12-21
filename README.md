@@ -4,13 +4,15 @@
   <img alt="Alessio Beltramino" src="./assets/header-dark.svg" width="100%" />
 </picture>
 
+<p align="center">PC Building · Platinum+ Optimizer · Italia</p>
+
 <br />
 
 <p align="center">
-  <a href="https://t.me/aledect"><img src="https://img.shields.io/badge/Telegram-%40aledect-161616?style=flat-square&logo=telegram&logoColor=c4c4c4&labelColor=0c0c0c" alt="Telegram" /></a>
-  <a href="https://t.me/+ZFaJNGzQDQ0wYjY0"><img src="https://img.shields.io/badge/Telegram_Group-Platinum%2B_Optimizer-161616?style=flat-square&logo=telegram&logoColor=c4c4c4&labelColor=0c0c0c" alt="Telegram Group" /></a>
   <a href="https://www.youtube.com/@Aledect"><img src="https://img.shields.io/badge/YouTube-%40Aledect-161616?style=flat-square&logo=youtube&logoColor=c4c4c4&labelColor=0c0c0c" alt="YouTube" /></a>
   <a href="https://www.tiktok.com/@aledect"><img src="https://img.shields.io/badge/TikTok-%40aledect-161616?style=flat-square&logo=tiktok&logoColor=c4c4c4&labelColor=0c0c0c" alt="TikTok" /></a>
+  <a href="https://t.me/aledect"><img src="https://img.shields.io/badge/Telegram-%40aledect-161616?style=flat-square&logo=telegram&logoColor=c4c4c4&labelColor=0c0c0c" alt="Telegram" /></a>
+  <a href="https://t.me/+ZFaJNGzQDQ0wYjY0"><img src="https://img.shields.io/badge/Telegram_Group-Platinum%2B_Optimizer-161616?style=flat-square&logo=telegram&logoColor=c4c4c4&labelColor=0c0c0c" alt="Telegram Group" /></a>
   <a href="https://discord.com/invite/rMZPgAJvPF"><img src="https://img.shields.io/badge/Discord-Server-161616?style=flat-square&logo=discord&logoColor=c4c4c4&labelColor=0c0c0c" alt="Discord Server" /></a>
   <a href="https://ko-fi.com/aledect"><img src="https://img.shields.io/badge/Ko--fi-Support-161616?style=flat-square&logo=kofi&logoColor=c4c4c4&labelColor=0c0c0c" alt="Ko-fi" /></a>
   <a href="mailto:beltraminoalessio@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-161616?style=flat-square&logo=gmail&logoColor=c4c4c4&labelColor=0c0c0c" alt="Email" /></a>
@@ -21,6 +23,12 @@
 ### About
 
 I'm Alessio, 16, from Italy. I build PCs and I'm interested in how computers work — hardware and software.
+
+---
+
+### Projects
+
+- [Platinum+ Optimizer](https://platinum.optimizer.workers.dev)
 
 ---
 
