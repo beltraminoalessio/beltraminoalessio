@@ -36,7 +36,6 @@ One of the things I like to do most is building PCs—choosing components, check
 | Telegram | [@aledect](https://t.me/aledect) |
 | Telegram Group | [Platinum+ Optimizer](https://t.me/+ZFaJNGzQDQ0wYjY0) |
 | Discord Server | [discord.com/invite/rMZPgAJvPF](https://discord.com/invite/rMZPgAJvPF) |
-| Discord Profile | [discord.com/users/1278098851236151412](https://discord.com/users/1278098851236151412) |
 | YouTube | [@Aledect](https://www.youtube.com/@Aledect) |
 | TikTok | [@aledect](https://www.tiktok.com/@aledect) |
 | Ko-fi | [ko-fi.com/aledect](https://ko-fi.com/aledect) |
