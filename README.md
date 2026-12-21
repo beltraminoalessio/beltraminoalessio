@@ -1,0 +1,41 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img alt="Alessio Beltramino" src="./assets/header-dark.svg" width="100%" />
+</picture>
+
+<br />
+
+<p align="center">
+  <a href="https://t.me/aledect"><img src="https://img.shields.io/badge/Telegram-%40aledect-161616?style=flat-square&logo=telegram&logoColor=c4c4c4&labelColor=0c0c0c" alt="Telegram" /></a>
+  <a href="https://www.youtube.com/@Aledect"><img src="https://img.shields.io/badge/YouTube-%40Aledect-161616?style=flat-square&logo=youtube&logoColor=c4c4c4&labelColor=0c0c0c" alt="YouTube" /></a>
+  <a href="https://www.tiktok.com/@aledect"><img src="https://img.shields.io/badge/TikTok-%40aledect-161616?style=flat-square&logo=tiktok&logoColor=c4c4c4&labelColor=0c0c0c" alt="TikTok" /></a>
+  <a href="https://discord.com/invite/rMZPgAJvPF"><img src="https://img.shields.io/badge/Discord-Server-161616?style=flat-square&logo=discord&logoColor=c4c4c4&labelColor=0c0c0c" alt="Discord Server" /></a>
+  <a href="https://ko-fi.com/platinumoptimizer"><img src="https://img.shields.io/badge/Ko--fi-Support-161616?style=flat-square&logo=kofi&logoColor=c4c4c4&labelColor=0c0c0c" alt="Ko-fi" /></a>
+  <a href="mailto:beltraminoalessio@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-161616?style=flat-square&logo=gmail&logoColor=c4c4c4&labelColor=0c0c0c" alt="Email" /></a>
+</p>
+
+---
+
+### About
+
+Hi, I'm Alessio, a 16-year-old from Italy.
+
+I really like computer science, and ever since I was little, I've always been curious about computers, how they were built, and how they worked on both the hardware and software sides.
+
+One of the things I like to do most is building PCs—choosing components, checking compatibility, and handling the assembly myself.
+
+---
+
+### Contacts
+
+| Platform | Link |
+| :--- | :--- |
+| GitHub | [github.com/beltraminoalessio](https://github.com/beltraminoalessio) |
+| Telegram | [@aledect](https://t.me/aledect) |
+| Discord Server | [discord.com/invite/rMZPgAJvPF](https://discord.com/invite/rMZPgAJvPF) |
+| Discord Profile | [discord.com/users/1278098851236151412](https://discord.com/users/1278098851236151412) |
+| YouTube | [@Aledect](https://www.youtube.com/@Aledect) |
+| TikTok | [@aledect](https://www.tiktok.com/@aledect) |
+| Ko-fi | [ko-fi.com/platinumoptimizer](https://ko-fi.com/platinumoptimizer) |
+| Email | [beltraminoalessio@gmail.com](mailto:beltraminoalessio@gmail.com) |
