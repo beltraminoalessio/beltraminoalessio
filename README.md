@@ -8,10 +8,11 @@
 
 <p align="center">
   <a href="https://t.me/aledect"><img src="https://img.shields.io/badge/Telegram-%40aledect-161616?style=flat-square&logo=telegram&logoColor=c4c4c4&labelColor=0c0c0c" alt="Telegram" /></a>
+  <a href="https://t.me/+ZFaJNGzQDQ0wYjY0"><img src="https://img.shields.io/badge/Telegram_Group-Platinum%2B_Optimizer-161616?style=flat-square&logo=telegram&logoColor=c4c4c4&labelColor=0c0c0c" alt="Telegram Group" /></a>
   <a href="https://www.youtube.com/@Aledect"><img src="https://img.shields.io/badge/YouTube-%40Aledect-161616?style=flat-square&logo=youtube&logoColor=c4c4c4&labelColor=0c0c0c" alt="YouTube" /></a>
   <a href="https://www.tiktok.com/@aledect"><img src="https://img.shields.io/badge/TikTok-%40aledect-161616?style=flat-square&logo=tiktok&logoColor=c4c4c4&labelColor=0c0c0c" alt="TikTok" /></a>
   <a href="https://discord.com/invite/rMZPgAJvPF"><img src="https://img.shields.io/badge/Discord-Server-161616?style=flat-square&logo=discord&logoColor=c4c4c4&labelColor=0c0c0c" alt="Discord Server" /></a>
-  <a href="https://ko-fi.com/platinumoptimizer"><img src="https://img.shields.io/badge/Ko--fi-Support-161616?style=flat-square&logo=kofi&logoColor=c4c4c4&labelColor=0c0c0c" alt="Ko-fi" /></a>
+  <a href="https://ko-fi.com/aledect"><img src="https://img.shields.io/badge/Ko--fi-Support-161616?style=flat-square&logo=kofi&logoColor=c4c4c4&labelColor=0c0c0c" alt="Ko-fi" /></a>
   <a href="mailto:beltraminoalessio@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-161616?style=flat-square&logo=gmail&logoColor=c4c4c4&labelColor=0c0c0c" alt="Email" /></a>
 </p>
 
@@ -33,9 +34,10 @@ One of the things I like to do most is building PCs—choosing components, check
 | :--- | :--- |
 | GitHub | [github.com/beltraminoalessio](https://github.com/beltraminoalessio) |
 | Telegram | [@aledect](https://t.me/aledect) |
+| Telegram Group | [Platinum+ Optimizer](https://t.me/+ZFaJNGzQDQ0wYjY0) |
 | Discord Server | [discord.com/invite/rMZPgAJvPF](https://discord.com/invite/rMZPgAJvPF) |
 | Discord Profile | [discord.com/users/1278098851236151412](https://discord.com/users/1278098851236151412) |
 | YouTube | [@Aledect](https://www.youtube.com/@Aledect) |
 | TikTok | [@aledect](https://www.tiktok.com/@aledect) |
-| Ko-fi | [ko-fi.com/platinumoptimizer](https://ko-fi.com/platinumoptimizer) |
+| Ko-fi | [ko-fi.com/aledect](https://ko-fi.com/aledect) |
 | Email | [beltraminoalessio@gmail.com](mailto:beltraminoalessio@gmail.com) |
