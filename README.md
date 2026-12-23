@@ -28,10 +28,9 @@ I'm Alessio, 16, from Italy. I build PCs and I'm interested in how computers wor
 
 ### Projects
 
-- [Platinum+ Optimizer](https://github.com/beltraminoalessio/platinum-optimizer) — Single-file PowerShell script for Windows 10 and 11: lower input delay, stable frame times, debloat, telemetry removal and a live hardware dashboard. Live site: [platinum.optimizer.workers.dev](https://platinum.optimizer.workers.dev)
-- [nip2script](https://github.com/beltraminoalessio/nip2script) — Turns NVIDIA Profile Inspector .nip files into standalone .cmd/.ps1 scripts applied via nvapi64.dll, with a reset script generator.
-- [Platinum Website](https://github.com/beltraminoalessio/platinum-website) — Official landing page and download endpoint for Platinum+ Optimizer, deployed on Cloudflare Workers.
-- [beltraminoalessio](https://github.com/beltraminoalessio/beltraminoalessio) — Alessio Beltramino | PC building | Platinum+ Optimizer
+- [Platinum+ Optimizer](https://github.com/beltraminoalessio/platinum-optimizer) — Windows 10/11 optimizer.
+- [nip2script](https://github.com/beltraminoalessio/nip2script) — .nip to script converter.
+- [Platinum Website](https://github.com/beltraminoalessio/platinum-website) — Official website.
 
 ---
 
